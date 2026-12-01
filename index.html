@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Metal Buildings | Free Quote | Breezy Buildings</title>
 <meta name="description" content="Get a free quote on a steel building. Barns, shops, garages, arenas and barndominium shells. Tell us your size, doors and windows for a free quote.">
-<link rel="canonical" href="https://example.com/">
+<link rel="canonical" href="https://breezybuilding.github.io/breezy-site/">
 <meta property="og:title" content="Metal Buildings | Breezy Buildings">
 <meta property="og:description" content="Free quotes on steel buildings, shops, barns and arenas.">
 <meta property="og:type" content="website">
@@ -87,6 +87,7 @@ footer{background:var(--pine);color:var(--pine-ink);padding:32px 0;font-size:.95
 <div><label for="l">Length (ft)</label><input id="l" type="number" inputmode="numeric" min="10" max="400" placeholder="40" required></div>
 <div><label for="h">Eave height (ft)</label><input id="h" type="number" inputmode="numeric" min="8" max="30" placeholder="14"></div>
 <div><label for="z">Zip code</label><input id="z" inputmode="numeric" maxlength="5" placeholder="75701" required></div>
+<div><label for="ad">Property address</label><input id="ad" autocomplete="street-address" placeholder="Street, city, state" required></div>
 <div><label for="r">Roll-up doors</label><input id="r" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
 <div><label for="d">Walk-in doors</label><input id="d" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
 <div><label for="n">Windows</label><input id="n" type="number" inputmode="numeric" min="0" max="20" value="0"></div>
@@ -129,13 +130,13 @@ var $=function(i){return document.getElementById(i)};
 $('f').addEventListener('submit',function(e){
 e.preventDefault();
 var w=$('w').value,l=$('l').value,h=$('h').value,z=$('z').value.trim();
-var nm=$('nm').value.trim(),ph=$('ph').value.trim(),em=$('em').value.trim(),s=$('s').value;
+var nm=$('nm').value.trim(),ad=$('ad').value.trim(),ph=$('ph').value.trim(),em=$('em').value.trim(),s=$('s').value;
 if(!(+w>=10&&+l>=10)){$('msg').textContent='Enter the width and length of the building.';$('w').focus();return}
 if(!/^\d{5}$/.test(z)){$('msg').textContent='Enter a 5-digit zip code.';$('z').focus();return}
 if(!s){$('msg').textContent='Tell us if you plan to sign within 30 days.';$('s').focus();return}
-if(!nm||!ph||!/\S+@\S+\.\S+/.test(em)){$('msg').textContent='Enter your name, phone and a valid email.';return}
+if(!nm||!ad||!ph||!/\S+@\S+\.\S+/.test(em)){$('msg').textContent='Enter your name, property address, phone and a valid email.';return}
 var size=w+'x'+l+(h?'x'+h:'');
-var data={name:nm,phone:ph,email:em,size:size,zip:z,roll_up_doors:$('r').value,walk_in_doors:$('d').value,windows:$('n').value,sign_within_30_days:s,_subject:'Quote request: '+size};
+var data={name:nm,phone:ph,email:em,size:size,zip:z,address:ad,roll_up_doors:$('r').value,walk_in_doors:$('d').value,windows:$('n').value,sign_within_30_days:s,_subject:'Quote request: '+size};
 var btn=$('f').querySelector('button');btn.disabled=true;$('msg').textContent='Sending…';
 fetch('https://formspree.io/f/maeogvvb',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)}).then(function(r){if(!r.ok)throw 0;$('f').reset();$('msg').textContent='Thanks, '+nm+'. We got your request and will contact you soon.'}).catch(function(){$('msg').textContent='Something went wrong. Call 972-763-5775 or email tucker@breezybuildings.com.'}).then(function(){btn.disabled=false});
 });
