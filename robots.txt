@@ -1,0 +1,9 @@
+# Note: crawlers only honor robots.txt at the site root.
+# On this GitHub Pages project URL that file is
+# https://breezybuilding.github.io/robots.txt, not this path.
+# A custom domain (for example breezybuildings.com) would make this file
+# take effect at the domain root once the site is served there.
+User-agent: *
+Allow: /
+
+Sitemap: https://breezybuilding.github.io/breezy-site/sitemap.xml
