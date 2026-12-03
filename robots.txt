@@ -1,8 +1,11 @@
-# Note: crawlers only honor robots.txt at the site root.
-# On this GitHub Pages project URL that file is
-# https://breezybuilding.github.io/robots.txt, not this path.
-# A custom domain (for example breezybuildings.com) would make this file
-# take effect at the domain root once the site is served there.
+# Breezy Buildings robots.txt
+# Crawlers only read robots.txt from the root of a host. While this site lives at
+# https://breezybuilding.github.io/breezy-site/ (a project path), search engines look for
+# https://breezybuilding.github.io/robots.txt instead, which this repository cannot serve.
+# Once a custom domain such as breezybuildings.com points at this site, this same file is
+# served at https://breezybuildings.com/robots.txt and starts to apply. At that point, change
+# the Sitemap line below (and BASE in the build script) to the custom domain.
+
 User-agent: *
 Allow: /
 
