@@ -32,6 +32,47 @@ Installation is included. There is no delivery fee.
 - [Mississippi](https://breezybuilding.github.io/breezy-site/metal-buildings-mississippi/): metal carports, garages, barns, workshops and lean-tos in Mississippi
 - [North Carolina](https://breezybuilding.github.io/breezy-site/metal-buildings-north-carolina/): metal carports, garages, barns, workshops and lean-tos in North Carolina
 - [South Carolina](https://breezybuilding.github.io/breezy-site/metal-buildings-south-carolina/): metal carports, garages, barns, workshops and lean-tos in South Carolina
+- [Texas](https://breezybuilding.github.io/breezy-site/metal-buildings-texas.html): metal carports, garages, barns, workshops and lean-tos in Texas
+- [Oklahoma](https://breezybuilding.github.io/breezy-site/metal-buildings-oklahoma.html): metal carports, garages, barns, workshops and lean-tos in Oklahoma
+- [Arkansas](https://breezybuilding.github.io/breezy-site/metal-buildings-arkansas.html): metal carports, garages, barns, workshops and lean-tos in Arkansas
+- [Missouri](https://breezybuilding.github.io/breezy-site/metal-buildings-missouri.html): metal carports, garages, barns, workshops and lean-tos in Missouri
+- [Colorado](https://breezybuilding.github.io/breezy-site/metal-buildings-colorado.html): metal carports, garages, barns, workshops and lean-tos in Colorado
+- [Arizona](https://breezybuilding.github.io/breezy-site/metal-buildings-arizona.html): metal carports, garages, barns, workshops and lean-tos quoted in Arizona
+- [California](https://breezybuilding.github.io/breezy-site/metal-buildings-california.html): metal carports, garages, barns, workshops and lean-tos quoted in California
+- [Connecticut](https://breezybuilding.github.io/breezy-site/metal-buildings-connecticut.html): metal carports, garages, barns, workshops and lean-tos quoted in Connecticut
+- [Delaware](https://breezybuilding.github.io/breezy-site/metal-buildings-delaware.html): metal carports, garages, barns, workshops and lean-tos quoted in Delaware
+- [Florida](https://breezybuilding.github.io/breezy-site/metal-buildings-florida.html): metal carports, garages, barns, workshops and lean-tos quoted in Florida
+- [Idaho](https://breezybuilding.github.io/breezy-site/metal-buildings-idaho.html): metal carports, garages, barns, workshops and lean-tos quoted in Idaho
+- [Illinois](https://breezybuilding.github.io/breezy-site/metal-buildings-illinois.html): metal carports, garages, barns, workshops and lean-tos quoted in Illinois
+- [Indiana](https://breezybuilding.github.io/breezy-site/metal-buildings-indiana.html): metal carports, garages, barns, workshops and lean-tos quoted in Indiana
+- [Iowa](https://breezybuilding.github.io/breezy-site/metal-buildings-iowa.html): metal carports, garages, barns, workshops and lean-tos quoted in Iowa
+- [Kansas](https://breezybuilding.github.io/breezy-site/metal-buildings-kansas.html): metal carports, garages, barns, workshops and lean-tos quoted in Kansas
+- [Louisiana](https://breezybuilding.github.io/breezy-site/metal-buildings-louisiana.html): metal carports, garages, barns, workshops and lean-tos quoted in Louisiana
+- [Maine](https://breezybuilding.github.io/breezy-site/metal-buildings-maine.html): metal carports, garages, barns, workshops and lean-tos quoted in Maine
+- [Maryland](https://breezybuilding.github.io/breezy-site/metal-buildings-maryland.html): metal carports, garages, barns, workshops and lean-tos quoted in Maryland
+- [Massachusetts](https://breezybuilding.github.io/breezy-site/metal-buildings-massachusetts.html): metal carports, garages, barns, workshops and lean-tos quoted in Massachusetts
+- [Michigan](https://breezybuilding.github.io/breezy-site/metal-buildings-michigan.html): metal carports, garages, barns, workshops and lean-tos quoted in Michigan
+- [Minnesota](https://breezybuilding.github.io/breezy-site/metal-buildings-minnesota.html): metal carports, garages, barns, workshops and lean-tos quoted in Minnesota
+- [Montana](https://breezybuilding.github.io/breezy-site/metal-buildings-montana.html): metal carports, garages, barns, workshops and lean-tos quoted in Montana
+- [Nebraska](https://breezybuilding.github.io/breezy-site/metal-buildings-nebraska.html): metal carports, garages, barns, workshops and lean-tos quoted in Nebraska
+- [Nevada](https://breezybuilding.github.io/breezy-site/metal-buildings-nevada.html): metal carports, garages, barns, workshops and lean-tos quoted in Nevada
+- [New Hampshire](https://breezybuilding.github.io/breezy-site/metal-buildings-new-hampshire.html): metal carports, garages, barns, workshops and lean-tos quoted in New Hampshire
+- [New Jersey](https://breezybuilding.github.io/breezy-site/metal-buildings-new-jersey.html): metal carports, garages, barns, workshops and lean-tos quoted in New Jersey
+- [New Mexico](https://breezybuilding.github.io/breezy-site/metal-buildings-new-mexico.html): metal carports, garages, barns, workshops and lean-tos quoted in New Mexico
+- [New York](https://breezybuilding.github.io/breezy-site/metal-buildings-new-york.html): metal carports, garages, barns, workshops and lean-tos quoted in New York
+- [North Dakota](https://breezybuilding.github.io/breezy-site/metal-buildings-north-dakota.html): metal carports, garages, barns, workshops and lean-tos quoted in North Dakota
+- [Ohio](https://breezybuilding.github.io/breezy-site/metal-buildings-ohio.html): metal carports, garages, barns, workshops and lean-tos quoted in Ohio
+- [Oregon](https://breezybuilding.github.io/breezy-site/metal-buildings-oregon.html): metal carports, garages, barns, workshops and lean-tos quoted in Oregon
+- [Pennsylvania](https://breezybuilding.github.io/breezy-site/metal-buildings-pennsylvania.html): metal carports, garages, barns, workshops and lean-tos quoted in Pennsylvania
+- [Rhode Island](https://breezybuilding.github.io/breezy-site/metal-buildings-rhode-island.html): metal carports, garages, barns, workshops and lean-tos quoted in Rhode Island
+- [South Dakota](https://breezybuilding.github.io/breezy-site/metal-buildings-south-dakota.html): metal carports, garages, barns, workshops and lean-tos quoted in South Dakota
+- [Utah](https://breezybuilding.github.io/breezy-site/metal-buildings-utah.html): metal carports, garages, barns, workshops and lean-tos quoted in Utah
+- [Vermont](https://breezybuilding.github.io/breezy-site/metal-buildings-vermont.html): metal carports, garages, barns, workshops and lean-tos quoted in Vermont
+- [Virginia](https://breezybuilding.github.io/breezy-site/metal-buildings-virginia.html): metal carports, garages, barns, workshops and lean-tos quoted in Virginia
+- [Washington](https://breezybuilding.github.io/breezy-site/metal-buildings-washington.html): metal carports, garages, barns, workshops and lean-tos quoted in Washington
+- [West Virginia](https://breezybuilding.github.io/breezy-site/metal-buildings-west-virginia.html): metal carports, garages, barns, workshops and lean-tos quoted in West Virginia
+- [Wisconsin](https://breezybuilding.github.io/breezy-site/metal-buildings-wisconsin.html): metal carports, garages, barns, workshops and lean-tos quoted in Wisconsin
+- [Wyoming](https://breezybuilding.github.io/breezy-site/metal-buildings-wyoming.html): metal carports, garages, barns, workshops and lean-tos quoted in Wyoming
 
 ## City pages
 
@@ -60,7 +101,7 @@ Light-gauge metal carports, garages, barns, workshops and lean-tos for homeowner
 
 ### Where do you install?
 
-Our first priority is the east side of the Mississippi, including Tennessee, Kentucky, Alabama, Georgia, Mississippi, North Carolina, South Carolina and Florida. The Midwest comes next, and we can quote buildings in the other contiguous states too. Alaska and Hawaii are outside our range.
+Our first priority is the east side of the Mississippi, including Tennessee, Kentucky, Alabama, Georgia, Mississippi, North Carolina, South Carolina and Florida. The Midwest and south-central states, including Texas, Oklahoma, Arkansas, Missouri and Colorado, come next, and we can quote buildings in the other contiguous states too. Alaska and Hawaii are outside our range.
 
 ### How do I get a quote?
 
