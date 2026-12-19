@@ -1,29 +1,46 @@
 # Breezy Buildings
 
-> Light-gauge metal carports, garages, barns, workshops and lean-tos for homeowners and small farms. Installation is included and there is no delivery fee.
+> Nationwide red iron and light-gauge tubular metal buildings — red iron shops, clear-span barns and barndominium shells, plus tubular carports, garages, barns, workshops, RV covers and lean-tos. Installation is included and there is no delivery fee.
 
-Breezy Buildings quotes and installs light-gauge steel buildings. Every quote is for the buyer's size, doors and site, and your zip code sets the wind and snow requirements used. We begin on the east side of the Mississippi, then move into the Midwest and the other contiguous states. Alaska and Hawaii are outside our range.
+Breezy Buildings quotes and installs red iron structural steel buildings and light-gauge tubular steel buildings for homeowners, farms, ranches and businesses. Every quote is for the buyer's size, doors, building style and site, and the zip code sets the wind and snow requirements used. We serve buyers nationwide across the contiguous United States, with priority markets in Texas, Oklahoma, Arkansas and Louisiana. Alaska and Hawaii are outside our range.
 
 Website: https://breezybuilding.github.io/breezy-site/
 Quote form: https://breezybuilding.github.io/breezy-site/#estimate
+Building quiz: https://breezybuilding.github.io/breezy-site/quiz/
 
 ## Contact
 
-- Phone: 972-763-5775
+- Phone or text: 972-763-5775
 - Email: tucker@breezybuildings.com
 - Message the Breezy Buildings page on Facebook
 
 ## What we sell
 
-- Metal carports, including taller carports for campers and boats
+### Red iron (structural steel)
+
+- Red iron shops, including wide clear-span ranch, farm and equipment shops
+- Red iron clear-span barns and commercial buildings
+- Red iron barndominium shells
+
+### Tubular / light-gauge steel
+
+- Metal carports, including taller carports and RV covers for campers and boats
 - Metal garages with roll-up and walk-in doors
 - Metal workshops
 - Metal barns for hay and equipment
+- Tubular barndominium shells
 - Lean-tos added to a carport, garage or barn
 
-Installation is included. There is no delivery fee.
+Installation is included. There is no delivery fee. The quote form lets buyers choose a building style: red iron, tubular / light-gauge, or not sure yet.
 
-## State pages
+## Priority states
+
+- [Texas](https://breezybuilding.github.io/breezy-site/metal-buildings-texas.html): red iron shops, clear-span barns, barndominiums and tubular metal carports, garages, barns and workshops in Texas
+- [Oklahoma](https://breezybuilding.github.io/breezy-site/metal-buildings-oklahoma.html): red iron ranch shops, clear-span barns, barndominiums and tubular metal carports, garages, barns and workshops in Oklahoma
+- [Arkansas](https://breezybuilding.github.io/breezy-site/metal-buildings-arkansas.html): red iron farm shops, clear-span barns, barndominiums and tubular metal carports, garages, barns and workshops in Arkansas
+- [Louisiana](https://breezybuilding.github.io/breezy-site/metal-buildings-louisiana.html): red iron shops, clear-span barns, barndominiums and tubular metal carports, garages, barns and boat or RV covers in Louisiana
+
+## Other state pages
 
 - [Tennessee](https://breezybuilding.github.io/breezy-site/metal-buildings-tennessee/): metal carports, garages, barns, workshops and lean-tos in Tennessee
 - [Kentucky](https://breezybuilding.github.io/breezy-site/metal-buildings-kentucky/): metal carports, garages, barns, workshops and lean-tos in Kentucky
@@ -32,9 +49,6 @@ Installation is included. There is no delivery fee.
 - [Mississippi](https://breezybuilding.github.io/breezy-site/metal-buildings-mississippi/): metal carports, garages, barns, workshops and lean-tos in Mississippi
 - [North Carolina](https://breezybuilding.github.io/breezy-site/metal-buildings-north-carolina/): metal carports, garages, barns, workshops and lean-tos in North Carolina
 - [South Carolina](https://breezybuilding.github.io/breezy-site/metal-buildings-south-carolina/): metal carports, garages, barns, workshops and lean-tos in South Carolina
-- [Texas](https://breezybuilding.github.io/breezy-site/metal-buildings-texas.html): metal carports, garages, barns, workshops and lean-tos in Texas
-- [Oklahoma](https://breezybuilding.github.io/breezy-site/metal-buildings-oklahoma.html): metal carports, garages, barns, workshops and lean-tos in Oklahoma
-- [Arkansas](https://breezybuilding.github.io/breezy-site/metal-buildings-arkansas.html): metal carports, garages, barns, workshops and lean-tos in Arkansas
 - [Missouri](https://breezybuilding.github.io/breezy-site/metal-buildings-missouri.html): metal carports, garages, barns, workshops and lean-tos in Missouri
 - [Colorado](https://breezybuilding.github.io/breezy-site/metal-buildings-colorado.html): metal carports, garages, barns, workshops and lean-tos in Colorado
 - [Arizona](https://breezybuilding.github.io/breezy-site/metal-buildings-arizona.html): metal carports, garages, barns, workshops and lean-tos quoted in Arizona
@@ -47,7 +61,6 @@ Installation is included. There is no delivery fee.
 - [Indiana](https://breezybuilding.github.io/breezy-site/metal-buildings-indiana.html): metal carports, garages, barns, workshops and lean-tos quoted in Indiana
 - [Iowa](https://breezybuilding.github.io/breezy-site/metal-buildings-iowa.html): metal carports, garages, barns, workshops and lean-tos quoted in Iowa
 - [Kansas](https://breezybuilding.github.io/breezy-site/metal-buildings-kansas.html): metal carports, garages, barns, workshops and lean-tos quoted in Kansas
-- [Louisiana](https://breezybuilding.github.io/breezy-site/metal-buildings-louisiana.html): metal carports, garages, barns, workshops and lean-tos quoted in Louisiana
 - [Maine](https://breezybuilding.github.io/breezy-site/metal-buildings-maine.html): metal carports, garages, barns, workshops and lean-tos quoted in Maine
 - [Maryland](https://breezybuilding.github.io/breezy-site/metal-buildings-maryland.html): metal carports, garages, barns, workshops and lean-tos quoted in Maryland
 - [Massachusetts](https://breezybuilding.github.io/breezy-site/metal-buildings-massachusetts.html): metal carports, garages, barns, workshops and lean-tos quoted in Massachusetts
@@ -76,18 +89,18 @@ Installation is included. There is no delivery fee.
 
 ## City pages
 
-- [Nashville, TN](https://breezybuilding.github.io/breezy-site/metal-carports-nashville-tn/): metal carports, garages, barns, workshops and lean-tos in the Nashville area
-- [Charlotte, NC](https://breezybuilding.github.io/breezy-site/metal-carports-charlotte-nc/): metal carports, garages, barns, workshops and lean-tos in the Charlotte area
-- [Louisville, KY](https://breezybuilding.github.io/breezy-site/metal-carports-louisville-ky/): metal carports, garages, barns, workshops and lean-tos in the Louisville area
-- [Huntsville, AL](https://breezybuilding.github.io/breezy-site/metal-carports-huntsville-al/): metal carports, garages, barns, workshops and lean-tos in the Huntsville area
-- [Memphis, TN](https://breezybuilding.github.io/breezy-site/metal-carports-memphis-tn/): metal carports, garages, barns, workshops and lean-tos in the Memphis area
-- [Raleigh, NC](https://breezybuilding.github.io/breezy-site/metal-carports-raleigh-nc/): metal carports, garages, barns, workshops and lean-tos in the Raleigh area
-- [Mobile, AL](https://breezybuilding.github.io/breezy-site/metal-carports-mobile-al/): metal carports, garages, barns, workshops and lean-tos in the Mobile area
-- [Savannah, GA](https://breezybuilding.github.io/breezy-site/metal-carports-savannah-ga/): metal carports, garages, barns, workshops and lean-tos in the Savannah area
-- [Chattanooga, TN](https://breezybuilding.github.io/breezy-site/metal-carports-chattanooga-tn/): metal carports, garages, barns, workshops and lean-tos in the Chattanooga area
-- [Gulfport, MS](https://breezybuilding.github.io/breezy-site/metal-carports-gulfport-ms/): metal carports, garages, barns, workshops and lean-tos in the Gulfport area
-- [Augusta, GA](https://breezybuilding.github.io/breezy-site/metal-carports-augusta-ga/): metal carports, garages, barns, workshops and lean-tos in the Augusta area
-- [Bowling Green, KY](https://breezybuilding.github.io/breezy-site/metal-carports-bowling-green-ky/): metal carports, garages, barns, workshops and lean-tos in the Bowling Green area
+- [Nashville, TN](https://breezybuilding.github.io/breezy-site/metal-carports-nashville-tn/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Nashville area
+- [Charlotte, NC](https://breezybuilding.github.io/breezy-site/metal-carports-charlotte-nc/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Charlotte area
+- [Louisville, KY](https://breezybuilding.github.io/breezy-site/metal-carports-louisville-ky/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Louisville area
+- [Huntsville, AL](https://breezybuilding.github.io/breezy-site/metal-carports-huntsville-al/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Huntsville area
+- [Memphis, TN](https://breezybuilding.github.io/breezy-site/metal-carports-memphis-tn/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Memphis area
+- [Raleigh, NC](https://breezybuilding.github.io/breezy-site/metal-carports-raleigh-nc/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Raleigh area
+- [Mobile, AL](https://breezybuilding.github.io/breezy-site/metal-carports-mobile-al/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Mobile area
+- [Savannah, GA](https://breezybuilding.github.io/breezy-site/metal-carports-savannah-ga/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Savannah area
+- [Chattanooga, TN](https://breezybuilding.github.io/breezy-site/metal-carports-chattanooga-tn/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Chattanooga area
+- [Gulfport, MS](https://breezybuilding.github.io/breezy-site/metal-carports-gulfport-ms/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Gulfport area
+- [Augusta, GA](https://breezybuilding.github.io/breezy-site/metal-carports-augusta-ga/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Augusta area
+- [Bowling Green, KY](https://breezybuilding.github.io/breezy-site/metal-carports-bowling-green-ky/): red iron and tubular metal buildings, carports, garages, barns and workshops in the Bowling Green area
 
 ## Frequently asked questions
 
@@ -97,19 +110,19 @@ Yes. Installation is included with your building and there is no delivery fee. Y
 
 ### What does Breezy Buildings sell?
 
-Light-gauge metal carports, garages, barns, workshops and lean-tos for homeowners and small farms. Tell us the width, length and eave height you want, along with the doors and windows, and we quote it for your site.
+Red iron and light-gauge tubular metal buildings nationwide, including shops, barndominium shells, garages, barns, carports, RV covers and lean-tos. Tell us the width, length, eave height and zip code you want, and we quote it for your site.
 
 ### Where do you install?
 
-Our first priority is the east side of the Mississippi, including Tennessee, Kentucky, Alabama, Georgia, Mississippi, North Carolina, South Carolina and Florida. The Midwest and south-central states, including Texas, Oklahoma, Arkansas, Missouri and Colorado, come next, and we can quote buildings in the other contiguous states too. Alaska and Hawaii are outside our range.
+We quote and serve buyers nationwide across the contiguous United States, including Texas, Oklahoma, Arkansas, Louisiana, the Southeast, the Midwest and coast to coast. Alaska and Hawaii are outside our range.
+
+### What is the difference between red iron and light-gauge tubular steel?
+
+Light-gauge tubular steel is formed from sheet steel and is popular for carports, garages, barns and backyard workshops. Red iron uses heavy structural steel I-beams for wider clear-span shops, commercial buildings and barndominium shells. We quote both nationwide.
 
 ### How do I get a quote?
 
-Call 972-763-5775, send a message to the Breezy Buildings page on Facebook, email tucker@breezybuildings.com, or fill out the quote form on this page with your size, zip code and property address.
-
-### Will I need a permit for my building?
-
-Often yes, particularly for an enclosed garage or a bigger building, but the rules depend on your city or county and on any HOA. Call your city or county building office before you place an order, and pass along whatever they require when you request your quote.
+Call or text 972-763-5775, send a message to the Breezy Buildings page on Facebook, email tucker@breezybuildings.com, or fill out the quote form on the website with your size, zip code and property address. The 1-minute building quiz is another way to start.
 
 ### What wind and snow requirements will my building be built for?
 
@@ -126,7 +139,3 @@ A clear spot with reasonably level ground and a way for a truck to reach it make
 ### How long does it take to get a building?
 
 Timing depends on the building you choose, your site and the season. We talk through timing with you when you request a quote.
-
-### What does light-gauge mean?
-
-It means the framing and panels are formed from sheet steel. This is the style used for carports, garages, barns and workshops on homeowner and small-farm properties.

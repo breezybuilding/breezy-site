@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-tennessee/</loc>
@@ -34,15 +34,15 @@
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-texas.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-oklahoma.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-arkansas.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-missouri.html</loc>
@@ -142,7 +142,7 @@
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-louisiana.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-maine.html</loc>
@@ -243,5 +243,9 @@
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-wyoming.html</loc>
     <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://breezybuilding.github.io/breezy-site/quiz/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
