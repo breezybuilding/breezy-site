@@ -7,6 +7,7 @@ Breezy Buildings quotes and installs red iron structural steel buildings and lig
 Website: https://breezybuilding.github.io/breezy-site/
 Quote form: https://breezybuilding.github.io/breezy-site/#estimate
 Building quiz: https://breezybuilding.github.io/breezy-site/quiz/
+Red iron and barndominium guide: https://breezybuilding.github.io/breezy-site/red-iron-buildings.html
 
 ## Contact
 
@@ -33,6 +34,28 @@ Building quiz: https://breezybuilding.github.io/breezy-site/quiz/
 
 Installation is included. There is no delivery fee. The quote form lets buyers choose a building style: red iron, tubular / light-gauge, or not sure yet.
 
+## Building guides
+
+- [Red iron buildings, clear-span shops and barndominium shells](https://breezybuilding.github.io/breezy-site/red-iron-buildings.html): what a red iron building and a red iron barndominium shell are, red iron vs. tubular steel, common clear-span footprints, and how to get a quote
+
+## Quick answers
+
+### What is Breezy Buildings?
+
+Breezy Buildings quotes and installs red iron structural steel buildings and light-gauge tubular steel buildings nationwide: red iron shops, clear-span barns and barndominium shells, plus tubular carports, garages, barns, workshops, RV covers and lean-tos. Installation is included and there is no delivery fee.
+
+### What is a red iron barndominium shell?
+
+A red iron barndominium shell is the structural steel frame, roof and exterior walls of a barndominium, built with heavy red iron (I-beam) framing, with a wide open interior and no interior posts, ready for the owner to finish as living space, shop bays or both.
+
+### Where does Breezy Buildings work?
+
+Nationwide across the contiguous United States, with priority markets in Texas, Oklahoma, Arkansas and Louisiana. Alaska and Hawaii are outside our range.
+
+### How do I contact Breezy Buildings?
+
+Call or text 972-763-5775, email tucker@breezybuildings.com, or send the quote form at https://breezybuilding.github.io/breezy-site/#estimate.
+
 ## Priority states
 
 - [Texas](https://breezybuilding.github.io/breezy-site/metal-buildings-texas.html): red iron shops, clear-span barns, barndominiums and tubular metal carports, garages, barns and workshops in Texas
@@ -57,33 +80,33 @@ Installation is included. There is no delivery fee. The quote form lets buyers c
 - [Delaware](https://breezybuilding.github.io/breezy-site/metal-buildings-delaware.html): metal carports, garages, barns, workshops and lean-tos quoted in Delaware
 - [Florida](https://breezybuilding.github.io/breezy-site/metal-buildings-florida.html): metal carports, garages, barns, workshops and lean-tos quoted in Florida
 - [Idaho](https://breezybuilding.github.io/breezy-site/metal-buildings-idaho.html): metal carports, garages, barns, workshops and lean-tos quoted in Idaho
-- [Illinois](https://breezybuilding.github.io/breezy-site/metal-buildings-illinois.html): metal carports, garages, barns, workshops and lean-tos quoted in Illinois
+- [Illinois](https://breezybuilding.github.io/breezy-site/metal-buildings-illinois.html): red iron shops, clear-span barns, barndominium shells and tubular metal carports, garages, barns, workshops and lean-tos in Illinois
 - [Indiana](https://breezybuilding.github.io/breezy-site/metal-buildings-indiana.html): metal carports, garages, barns, workshops and lean-tos quoted in Indiana
-- [Iowa](https://breezybuilding.github.io/breezy-site/metal-buildings-iowa.html): metal carports, garages, barns, workshops and lean-tos quoted in Iowa
-- [Kansas](https://breezybuilding.github.io/breezy-site/metal-buildings-kansas.html): metal carports, garages, barns, workshops and lean-tos quoted in Kansas
+- [Iowa](https://breezybuilding.github.io/breezy-site/metal-buildings-iowa.html): red iron shops, clear-span barns, barndominium shells and tubular metal carports, garages, barns, workshops and lean-tos in Iowa
+- [Kansas](https://breezybuilding.github.io/breezy-site/metal-buildings-kansas.html): red iron shops, clear-span barns, barndominium shells and tubular metal carports, garages, barns, workshops and lean-tos in Kansas
 - [Maine](https://breezybuilding.github.io/breezy-site/metal-buildings-maine.html): metal carports, garages, barns, workshops and lean-tos quoted in Maine
 - [Maryland](https://breezybuilding.github.io/breezy-site/metal-buildings-maryland.html): metal carports, garages, barns, workshops and lean-tos quoted in Maryland
 - [Massachusetts](https://breezybuilding.github.io/breezy-site/metal-buildings-massachusetts.html): metal carports, garages, barns, workshops and lean-tos quoted in Massachusetts
 - [Michigan](https://breezybuilding.github.io/breezy-site/metal-buildings-michigan.html): metal carports, garages, barns, workshops and lean-tos quoted in Michigan
 - [Minnesota](https://breezybuilding.github.io/breezy-site/metal-buildings-minnesota.html): metal carports, garages, barns, workshops and lean-tos quoted in Minnesota
 - [Montana](https://breezybuilding.github.io/breezy-site/metal-buildings-montana.html): metal carports, garages, barns, workshops and lean-tos quoted in Montana
-- [Nebraska](https://breezybuilding.github.io/breezy-site/metal-buildings-nebraska.html): metal carports, garages, barns, workshops and lean-tos quoted in Nebraska
+- [Nebraska](https://breezybuilding.github.io/breezy-site/metal-buildings-nebraska.html): red iron shops, clear-span barns, barndominium shells and tubular metal carports, garages, barns, workshops and lean-tos in Nebraska
 - [Nevada](https://breezybuilding.github.io/breezy-site/metal-buildings-nevada.html): metal carports, garages, barns, workshops and lean-tos quoted in Nevada
 - [New Hampshire](https://breezybuilding.github.io/breezy-site/metal-buildings-new-hampshire.html): metal carports, garages, barns, workshops and lean-tos quoted in New Hampshire
 - [New Jersey](https://breezybuilding.github.io/breezy-site/metal-buildings-new-jersey.html): metal carports, garages, barns, workshops and lean-tos quoted in New Jersey
-- [New Mexico](https://breezybuilding.github.io/breezy-site/metal-buildings-new-mexico.html): metal carports, garages, barns, workshops and lean-tos quoted in New Mexico
+- [New Mexico](https://breezybuilding.github.io/breezy-site/metal-buildings-new-mexico.html): red iron shops, clear-span barns, barndominium shells and tubular metal carports, garages, barns, workshops and lean-tos in New Mexico
 - [New York](https://breezybuilding.github.io/breezy-site/metal-buildings-new-york.html): metal carports, garages, barns, workshops and lean-tos quoted in New York
 - [North Dakota](https://breezybuilding.github.io/breezy-site/metal-buildings-north-dakota.html): metal carports, garages, barns, workshops and lean-tos quoted in North Dakota
 - [Ohio](https://breezybuilding.github.io/breezy-site/metal-buildings-ohio.html): metal carports, garages, barns, workshops and lean-tos quoted in Ohio
 - [Oregon](https://breezybuilding.github.io/breezy-site/metal-buildings-oregon.html): metal carports, garages, barns, workshops and lean-tos quoted in Oregon
-- [Pennsylvania](https://breezybuilding.github.io/breezy-site/metal-buildings-pennsylvania.html): metal carports, garages, barns, workshops and lean-tos quoted in Pennsylvania
+- [Pennsylvania](https://breezybuilding.github.io/breezy-site/metal-buildings-pennsylvania.html): red iron shops, clear-span barns, barndominium shells and tubular metal carports, garages, barns, workshops and lean-tos in Pennsylvania
 - [Rhode Island](https://breezybuilding.github.io/breezy-site/metal-buildings-rhode-island.html): metal carports, garages, barns, workshops and lean-tos quoted in Rhode Island
 - [South Dakota](https://breezybuilding.github.io/breezy-site/metal-buildings-south-dakota.html): metal carports, garages, barns, workshops and lean-tos quoted in South Dakota
 - [Utah](https://breezybuilding.github.io/breezy-site/metal-buildings-utah.html): metal carports, garages, barns, workshops and lean-tos quoted in Utah
 - [Vermont](https://breezybuilding.github.io/breezy-site/metal-buildings-vermont.html): metal carports, garages, barns, workshops and lean-tos quoted in Vermont
-- [Virginia](https://breezybuilding.github.io/breezy-site/metal-buildings-virginia.html): metal carports, garages, barns, workshops and lean-tos quoted in Virginia
+- [Virginia](https://breezybuilding.github.io/breezy-site/metal-buildings-virginia.html): red iron shops, clear-span barns, barndominium shells and tubular metal carports, garages, barns, workshops and lean-tos in Virginia
 - [Washington](https://breezybuilding.github.io/breezy-site/metal-buildings-washington.html): metal carports, garages, barns, workshops and lean-tos quoted in Washington
-- [West Virginia](https://breezybuilding.github.io/breezy-site/metal-buildings-west-virginia.html): metal carports, garages, barns, workshops and lean-tos quoted in West Virginia
+- [West Virginia](https://breezybuilding.github.io/breezy-site/metal-buildings-west-virginia.html): red iron shops, clear-span barns, barndominium shells and tubular metal carports, garages, barns, workshops and lean-tos in West Virginia
 - [Wisconsin](https://breezybuilding.github.io/breezy-site/metal-buildings-wisconsin.html): metal carports, garages, barns, workshops and lean-tos quoted in Wisconsin
 - [Wyoming](https://breezybuilding.github.io/breezy-site/metal-buildings-wyoming.html): metal carports, garages, barns, workshops and lean-tos quoted in Wyoming
 
