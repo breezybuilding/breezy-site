@@ -170,3 +170,11 @@ Timing depends on the building you choose, your site and the season. We talk thr
 - [Metal Barns](https://breezybuilding.github.io/breezy-site/metal-barns.html): Clear-span red iron barns, Carolina and Seneca steel barns, and step-down horse barns installed nationwide with no delivery fee. Call 972-763-5775.
 - [Metal Workshops & Red Iron Shops](https://breezybuilding.github.io/breezy-site/metal-workshops.html): Red iron clear-span steel shops and tubular metal workshops installed nationwide with no delivery fee. Custom doors, eaves and windows. Call 972-763-5775.
 - [Metal RV Covers & Boat Shelters](https://breezybuilding.github.io/breezy-site/rv-covers.html): Extra-tall metal RV covers, camper carports and boat shelters installed nationwide with no delivery fee. Vertical roofs and side panels. Call 972-763-5775.
+
+### New high-intent red iron & metro guides (updated 2026-12-26)
+
+- [Red iron metal shops](https://breezybuilding.github.io/breezy-site/red-iron-shops.html): clear-span structural steel shops for farms, ranches, mechanics and commercial fleets
+- [Red iron barndominium shells](https://breezybuilding.github.io/breezy-site/barndominium-shells.html): column-free red iron barndo shells ready for living quarters, shop bays and porches
+- [Clear-span metal barns](https://breezybuilding.github.io/breezy-site/clear-span-barns.html): unobstructed red iron and tubular steel barns for hay, tractors and livestock
+- [Dallas & Fort Worth, TX metal buildings](https://breezybuilding.github.io/breezy-site/metal-buildings-dallas-tx.html): red iron shops, barndo shells, barns and tubular carports across DFW and North Texas
+- [Oklahoma City, OK metal buildings](https://breezybuilding.github.io/breezy-site/metal-buildings-oklahoma-city-ok.html): red iron shops, barndo shells, barns and tubular carports across Oklahoma City and Central Oklahoma
