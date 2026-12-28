@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-tennessee/</loc>
@@ -34,15 +34,15 @@
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-texas.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-oklahoma.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-arkansas.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-missouri.html</loc>
@@ -142,7 +142,7 @@
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-louisiana.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://breezybuilding.github.io/breezy-site/metal-buildings-maine.html</loc>
@@ -282,4 +282,9 @@
   <url><loc>https://breezybuilding.github.io/breezy-site/metal-buildings-little-rock-ar.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://breezybuilding.github.io/breezy-site/metal-buildings-baton-rouge-la.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://breezybuilding.github.io/breezy-site/commercial-metal-buildings.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://breezybuilding.github.io/breezy-site/metal-buildings-san-antonio-tx.html</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://breezybuilding.github.io/breezy-site/metal-buildings-austin-tx.html</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://breezybuilding.github.io/breezy-site/metal-buildings-fort-worth-tx.html</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://breezybuilding.github.io/breezy-site/metal-buildings-shreveport-la.html</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://breezybuilding.github.io/breezy-site/metal-buildings-fayetteville-ar.html</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
 </urlset>

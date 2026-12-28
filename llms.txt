@@ -186,3 +186,11 @@ Timing depends on the building you choose, your site and the season. We talk thr
 - [Little Rock & Central Arkansas metal buildings](https://breezybuilding.github.io/breezy-site/metal-buildings-little-rock-ar.html): Red iron shops, barndominium shells, barns and tubular carports for Little Rock, North Little Rock and Central Arkansas. Call 972-763-5775.
 - [Baton Rouge & South Louisiana metal buildings](https://breezybuilding.github.io/breezy-site/metal-buildings-baton-rouge-la.html): Red iron shops, barndominium shells, barns and tubular carports for Baton Rouge, Denham Springs and South Louisiana. Call 972-763-5775.
 - [Commercial metal buildings](https://breezybuilding.github.io/breezy-site/commercial-metal-buildings.html): Commercial red iron and tubular metal buildings for warehouses, shops, agriculture and storage nationwide. Call or text 972-763-5775.
+
+### New metro & commercial guides (updated 2026-12-28)
+
+- [San Antonio & Hill Country metal buildings](https://breezybuilding.github.io/breezy-site/metal-buildings-san-antonio-tx.html): Red iron shops, barndominium shells, barns and tubular carports for San Antonio, Boerne, New Braunfels and the Hill Country. Call or text 972-763-5775.
+- [Austin & Central Texas metal buildings](https://breezybuilding.github.io/breezy-site/metal-buildings-austin-tx.html): Red iron shops, barndominium shells, barns and tubular carports for Austin, Round Rock, Georgetown and Central Texas. Call or text 972-763-5775.
+- [Fort Worth & Tarrant County metal buildings](https://breezybuilding.github.io/breezy-site/metal-buildings-fort-worth-tx.html): Red iron shops, barndominium shells, barns and tubular carports for Fort Worth, Weatherford, Burleson and Tarrant County. Call or text 972-763-5775.
+- [Shreveport-Bossier metal buildings](https://breezybuilding.github.io/breezy-site/metal-buildings-shreveport-la.html): Red iron shops, barndominium shells, barns and tubular carports for Shreveport, Bossier City and Northwest Louisiana. Call or text 972-763-5775.
+- [Fayetteville & Northwest Arkansas metal buildings](https://breezybuilding.github.io/breezy-site/metal-buildings-fayetteville-ar.html): Red iron shops, barndominium shells, barns and tubular carports for Fayetteville, Springdale, Rogers and Northwest Arkansas. Call or text 972-763-5775.
