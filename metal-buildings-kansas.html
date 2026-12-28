@@ -30,7 +30,53 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
-<style>.foot-nav{margin-top:8px}.foot-region{display:flex;flex-wrap:wrap;gap:4px 14px;margin:.45em 0 0;font-size:.95rem}.foot-region strong{margin-right:2px}.cols h4{margin:0 0 .5em}</style>
+<style>.foot-nav{margin-top:8px}.foot-region{display:flex;flex-wrap:wrap;gap:4px 14px;margin:.45em 0 0;font-size:.95rem}.foot-region strong{margin-right:2px}.cols h4{margin:0 0 .5em}
+/* Photo-forward layout and compact service-area directory */
+.hero-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:26px 0 0;width:100%}
+.hero .hero-photo{margin:0;min-width:0;overflow:hidden;border-radius:10px;background:var(--surface,#fff);border:1px solid rgba(255,255,255,.2);box-shadow:0 10px 28px rgba(0,0,0,.16)}
+.hero .hero-photo img,.clean-gallery .clean-photo img{display:block;width:100%;height:auto;aspect-ratio:16 / 10;object-fit:cover;margin:0}
+.hero .hero-photo figcaption{padding:9px 13px;font-size:.9rem;line-height:1.35;color:var(--ink,#1c2420);background:var(--surface,#fff)}
+.clean-gallery{padding:44px 0;background:var(--bg,#f3f5f3);color:var(--ink,#1c2420)}
+.clean-gallery h2{margin-top:0;margin-bottom:10px}
+.clean-gallery .clean-gallery-intro{color:var(--muted,#55605a);margin:0 0 24px}
+.clean-gallery .clean-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:none}
+.clean-gallery .clean-photo-grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.clean-gallery .clean-photo{margin:0;min-width:0;overflow:hidden;background:var(--surface,#fff);border:1px solid var(--line,#d4dbd6);border-radius:10px;box-shadow:0 5px 16px rgba(0,0,0,.06)}
+.clean-gallery .clean-photo figcaption{padding:11px 14px;font-size:.95rem;line-height:1.4;color:var(--ink,#1c2420)}
+.clean-building-links{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:18px 0 0;padding:0}
+.clean-building-links li{margin:0;padding:0}
+.clean-building-links a{display:inline-block;padding:9px 15px;border:1px solid var(--line,#d4dbd6);border-radius:6px;background:var(--surface,#fff);color:var(--ink,#1c2420);text-decoration:none;font-weight:600;line-height:1.3}
+.clean-building-links a:hover{text-decoration:underline}
+footer details.area-dir{margin:20px 0 0;padding:14px 0 0;border:0;border-top:1px solid rgba(255,255,255,.2);background:transparent;color:inherit;text-align:left}
+footer details.area-dir > summary{display:list-item;list-style:disclosure-closed inside;cursor:pointer;font-size:.9rem;font-weight:400;line-height:1.5;color:inherit;margin:0;padding:0;width:fit-content;max-width:100%}
+footer details.area-dir[open] > summary{list-style-type:disclosure-open}
+footer details.area-dir:not([open]) > .area-dir-content{display:none}
+footer .area-dir-content{padding:8px 0 4px}
+footer .area-dir-content .area-dir-heading{font-size:.95rem;font-weight:700;margin:14px 0 8px;color:inherit}
+footer .area-dir-content ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px 18px;list-style:none;padding:0;margin:0}
+footer .area-dir-content li{margin:0;padding:0}
+footer .area-dir-content a{display:inline;color:inherit;font-size:.88rem;font-weight:400;text-decoration:none;padding:2px 0;margin:0}
+footer .area-dir-content a:hover,footer .area-dir-content a:focus-visible{text-decoration:underline}
+@media(max-width:900px){
+ .clean-gallery .clean-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ footer .area-dir-content ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ .hero-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
+ .hero .hero-photo figcaption{padding:7px 9px;font-size:.8rem}
+ .clean-gallery{padding:30px 0}
+ .clean-gallery .clean-photo-grid,.clean-gallery .clean-photo-grid.four{grid-template-columns:minmax(0,1fr);gap:16px}
+ footer .area-dir-content ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media(min-width:901px){
+ .clean-gallery .clean-photo-grid.ten{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .clean-gallery .clean-photo-grid.ten .clean-photo{grid-column:span 2}
+ .clean-gallery .clean-photo-grid.ten .clean-photo:nth-child(-n+2),
+ .clean-gallery .clean-photo-grid.ten .clean-photo:nth-child(n+9){grid-column:span 3}
+}
+.clean-gallery + #estimate .est{margin-top:0}
+</style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@id":"https://breezybuilding.github.io/breezy-site/#business","@type":"HomeAndConstructionBusiness","name":"Breezy Buildings","url":"https://breezybuilding.github.io/breezy-site/","telephone":"+1-972-763-5775"}
 </script>
@@ -68,6 +114,13 @@
 <p class="small hero-dm">Prefer to message? <a href="https://www.facebook.com/profile.php?id=61594881836141" rel="noopener">DM the Breezy Buildings page on Facebook</a>.</p>
 </div>
 </div>
+<section class="clean-gallery" id="building-photos" aria-labelledby="building-photos-heading"><div class="wrap"><h2 id="building-photos-heading">Metal Building Examples</h2><p class="clean-gallery-intro">Looking for a metal building in Kansas? Here are a few building styles to help you plan your project.</p><div class="clean-photo-grid four">
+<figure class="clean-photo"><img src="quiz/img/tan-shop.jpg" alt="Tan metal shop with a dark roll-up door, side windows and an attached lean-to" width="900" height="647" loading="lazy" decoding="async"><figcaption>Tan metal workshop with a lean-to</figcaption></figure>
+<figure class="clean-photo"><img src="quiz/img/green-multibay-garage.jpg" alt="Forest green multi-bay metal garage with white trim and roll-up doors on a concrete pad" width="588" height="441" loading="lazy" decoding="async"><figcaption>Green multi-bay garage with white trim</figcaption></figure>
+<figure class="clean-photo"><img src="quiz/img/carport-2car.jpg" alt="Two-car metal carport with a rounded roof covering two parked vehicles" width="900" height="682" loading="lazy" decoding="async"><figcaption>Two-car metal carport</figcaption></figure>
+<figure class="clean-photo"><img src="quiz/img/barn-leanto.jpg" alt="Light gray metal barn with a dark roof, open side bays and a lean-to" width="876" height="900" loading="lazy" decoding="async"><figcaption>Metal barn with a lean-to</figcaption></figure>
+</div></div></section>
+
 <div class="wrap" id="estimate">
 <div class="est">
 <h2>Get your free quote</h2>
@@ -127,7 +180,7 @@
 <li>Lean-tos along the side of an existing building.</li>
 </ul>
 <p>We quote both red iron and light-gauge tubular steel buildings in Kansas and nationwide across the contiguous United States. Installation is included and there is no delivery fee.</p>
-<p>We also quote Wichita, Topeka, Salina, Manhattan, Hutchinson, Emporia, Hays, Dodge City, Garden City, and communities across Kansas. Send your zip code if your town is not listed.</p>
+<p>We quote metal buildings for properties throughout Kansas, whether you are building in town or on rural land. Send your zip code and tell us what you would like to build.</p>
 </div>
 </section>
 <section class="alt" id="faq">
@@ -164,11 +217,7 @@
 </div>
 </section>
 
-<section><div class="wrap">
-<h2>Other states we serve</h2>
-<div class="cols"><div><h3>Southeast</h3><ul class="linklist"><li><a href="metal-buildings-alabama/">Alabama</a></li><li><a href="metal-buildings-florida.html">Florida</a></li><li><a href="metal-buildings-georgia/">Georgia</a></li><li><a href="metal-buildings-kentucky/">Kentucky</a></li><li><a href="metal-buildings-mississippi/">Mississippi</a></li><li><a href="metal-buildings-north-carolina/">North Carolina</a></li><li><a href="metal-buildings-south-carolina/">South Carolina</a></li><li><a href="metal-buildings-tennessee/">Tennessee</a></li></ul></div><div><h3>Mid-Atlantic</h3><ul class="linklist"><li><a href="metal-buildings-delaware.html">Delaware</a></li><li><a href="metal-buildings-maryland.html">Maryland</a></li><li><a href="metal-buildings-new-jersey.html">New Jersey</a></li><li><a href="metal-buildings-new-york.html">New York</a></li><li><a href="metal-buildings-pennsylvania.html">Pennsylvania</a></li><li><a href="metal-buildings-virginia.html">Virginia</a></li><li><a href="metal-buildings-west-virginia.html">West Virginia</a></li></ul></div><div><h3>New England</h3><ul class="linklist"><li><a href="metal-buildings-connecticut.html">Connecticut</a></li><li><a href="metal-buildings-maine.html">Maine</a></li><li><a href="metal-buildings-massachusetts.html">Massachusetts</a></li><li><a href="metal-buildings-new-hampshire.html">New Hampshire</a></li><li><a href="metal-buildings-rhode-island.html">Rhode Island</a></li><li><a href="metal-buildings-vermont.html">Vermont</a></li></ul></div><div><h3>Great Lakes</h3><ul class="linklist"><li><a href="metal-buildings-illinois.html">Illinois</a></li><li><a href="metal-buildings-indiana.html">Indiana</a></li><li><a href="metal-buildings-michigan.html">Michigan</a></li><li><a href="metal-buildings-minnesota.html">Minnesota</a></li><li><a href="metal-buildings-ohio.html">Ohio</a></li><li><a href="metal-buildings-wisconsin.html">Wisconsin</a></li></ul></div><div><h3>Plains</h3><ul class="linklist"><li><a href="metal-buildings-iowa.html">Iowa</a></li><li><a href="metal-buildings-missouri.html">Missouri</a></li><li><a href="metal-buildings-nebraska.html">Nebraska</a></li><li><a href="metal-buildings-north-dakota.html">North Dakota</a></li><li><a href="metal-buildings-south-dakota.html">South Dakota</a></li></ul></div><div><h3>South Central</h3><ul class="linklist"><li><a href="metal-buildings-arkansas.html">Arkansas</a></li><li><a href="metal-buildings-louisiana.html">Louisiana</a></li><li><a href="metal-buildings-oklahoma.html">Oklahoma</a></li><li><a href="metal-buildings-texas.html">Texas</a></li></ul></div><div><h3>Mountain West</h3><ul class="linklist"><li><a href="metal-buildings-arizona.html">Arizona</a></li><li><a href="metal-buildings-colorado.html">Colorado</a></li><li><a href="metal-buildings-idaho.html">Idaho</a></li><li><a href="metal-buildings-montana.html">Montana</a></li><li><a href="metal-buildings-nevada.html">Nevada</a></li><li><a href="metal-buildings-new-mexico.html">New Mexico</a></li><li><a href="metal-buildings-utah.html">Utah</a></li><li><a href="metal-buildings-wyoming.html">Wyoming</a></li></ul></div><div><h3>Pacific</h3><ul class="linklist"><li><a href="metal-buildings-california.html">California</a></li><li><a href="metal-buildings-oregon.html">Oregon</a></li><li><a href="metal-buildings-washington.html">Washington</a></li></ul></div></div>
-<p><a href="./#service-areas">See every service area</a></p>
-</div></section>
+<section class="clean-explore"><div class="wrap"><h2>Explore our buildings</h2><ul class="clean-building-links"><li><a href="./">Home</a></li><li><a href="metal-carports.html">Metal carports</a></li><li><a href="metal-garages.html">Metal garages</a></li><li><a href="metal-barns.html">Metal barns</a></li><li><a href="metal-workshops.html">Metal workshops</a></li><li><a href="rv-covers.html">RV covers</a></li><li><a href="red-iron-buildings.html">Red iron buildings</a></li><li><a href="red-iron-shops.html">Red iron shops</a></li><li><a href="barndominium-shells.html">Barndominium shells</a></li><li><a href="clear-span-barns.html">Clear-span barns</a></li><li><a href="commercial-metal-buildings.html">Commercial metal buildings</a></li></ul></div></section>
 </main>
 <script>
 (function(){
@@ -192,7 +241,18 @@ fetch('https://formspree.io/f/maeogvvb',{method:'POST',headers:{'Content-Type':'
 <p class="foot-brand">Breezy Buildings</p>
 <p>Nationwide red iron and light-gauge tubular metal buildings — shops, barndominium shells, garages, barns, carports and lean-tos.</p>
 <p><a href="tel:+19727635775">972-763-5775</a> &middot; <a href="mailto:tucker@breezybuildings.com">tucker@breezybuildings.com</a></p>
-<nav aria-label="Service areas" class="foot-nav"><p class="foot-links"><a href="./">Home</a> <a href="./#service-areas">All service areas</a></p><p class="foot-region"><strong>Southeast</strong> <a href="metal-buildings-alabama/">Alabama</a> <a href="metal-buildings-florida.html">Florida</a> <a href="metal-buildings-georgia/">Georgia</a> <a href="metal-buildings-kentucky/">Kentucky</a> <a href="metal-buildings-mississippi/">Mississippi</a> <a href="metal-buildings-north-carolina/">North Carolina</a> <a href="metal-buildings-south-carolina/">South Carolina</a> <a href="metal-buildings-tennessee/">Tennessee</a></p><p class="foot-region"><strong>Mid-Atlantic</strong> <a href="metal-buildings-delaware.html">Delaware</a> <a href="metal-buildings-maryland.html">Maryland</a> <a href="metal-buildings-new-jersey.html">New Jersey</a> <a href="metal-buildings-new-york.html">New York</a> <a href="metal-buildings-pennsylvania.html">Pennsylvania</a> <a href="metal-buildings-virginia.html">Virginia</a> <a href="metal-buildings-west-virginia.html">West Virginia</a></p><p class="foot-region"><strong>New England</strong> <a href="metal-buildings-connecticut.html">Connecticut</a> <a href="metal-buildings-maine.html">Maine</a> <a href="metal-buildings-massachusetts.html">Massachusetts</a> <a href="metal-buildings-new-hampshire.html">New Hampshire</a> <a href="metal-buildings-rhode-island.html">Rhode Island</a> <a href="metal-buildings-vermont.html">Vermont</a></p><p class="foot-region"><strong>Great Lakes</strong> <a href="metal-buildings-illinois.html">Illinois</a> <a href="metal-buildings-indiana.html">Indiana</a> <a href="metal-buildings-michigan.html">Michigan</a> <a href="metal-buildings-minnesota.html">Minnesota</a> <a href="metal-buildings-ohio.html">Ohio</a> <a href="metal-buildings-wisconsin.html">Wisconsin</a></p><p class="foot-region"><strong>Plains</strong> <a href="metal-buildings-iowa.html">Iowa</a> <a href="metal-buildings-kansas.html">Kansas</a> <a href="metal-buildings-missouri.html">Missouri</a> <a href="metal-buildings-nebraska.html">Nebraska</a> <a href="metal-buildings-north-dakota.html">North Dakota</a> <a href="metal-buildings-south-dakota.html">South Dakota</a></p><p class="foot-region"><strong>South Central</strong> <a href="metal-buildings-arkansas.html">Arkansas</a> <a href="metal-buildings-louisiana.html">Louisiana</a> <a href="metal-buildings-oklahoma.html">Oklahoma</a> <a href="metal-buildings-texas.html">Texas</a></p><p class="foot-region"><strong>Mountain West</strong> <a href="metal-buildings-arizona.html">Arizona</a> <a href="metal-buildings-colorado.html">Colorado</a> <a href="metal-buildings-idaho.html">Idaho</a> <a href="metal-buildings-montana.html">Montana</a> <a href="metal-buildings-nevada.html">Nevada</a> <a href="metal-buildings-new-mexico.html">New Mexico</a> <a href="metal-buildings-utah.html">Utah</a> <a href="metal-buildings-wyoming.html">Wyoming</a></p><p class="foot-region"><strong>Pacific</strong> <a href="metal-buildings-california.html">California</a> <a href="metal-buildings-oregon.html">Oregon</a> <a href="metal-buildings-washington.html">Washington</a></p></nav>
+<nav aria-label="Service areas" class="foot-nav"><p class="foot-links"><a href="./">Home</a> <a href="#footer-service-areas">All service areas</a></p></nav>
+
+<details class="area-dir" id="footer-service-areas">
+<summary>Service areas across all 48 states</summary>
+<div class="area-dir-content">
+<p class="area-dir-heading">States</p>
+<ul><li><a href="metal-buildings-alabama/">Alabama</a></li><li><a href="metal-buildings-arizona.html">Arizona</a></li><li><a href="metal-buildings-arkansas.html">Arkansas</a></li><li><a href="metal-buildings-california.html">California</a></li><li><a href="metal-buildings-colorado.html">Colorado</a></li><li><a href="metal-buildings-connecticut.html">Connecticut</a></li><li><a href="metal-buildings-delaware.html">Delaware</a></li><li><a href="metal-buildings-florida.html">Florida</a></li><li><a href="metal-buildings-georgia/">Georgia</a></li><li><a href="metal-buildings-idaho.html">Idaho</a></li><li><a href="metal-buildings-illinois.html">Illinois</a></li><li><a href="metal-buildings-indiana.html">Indiana</a></li><li><a href="metal-buildings-iowa.html">Iowa</a></li><li><a href="metal-buildings-kansas.html">Kansas</a></li><li><a href="metal-buildings-kentucky/">Kentucky</a></li><li><a href="metal-buildings-louisiana.html">Louisiana</a></li><li><a href="metal-buildings-maine.html">Maine</a></li><li><a href="metal-buildings-maryland.html">Maryland</a></li><li><a href="metal-buildings-massachusetts.html">Massachusetts</a></li><li><a href="metal-buildings-michigan.html">Michigan</a></li><li><a href="metal-buildings-minnesota.html">Minnesota</a></li><li><a href="metal-buildings-mississippi/">Mississippi</a></li><li><a href="metal-buildings-missouri.html">Missouri</a></li><li><a href="metal-buildings-montana.html">Montana</a></li><li><a href="metal-buildings-nebraska.html">Nebraska</a></li><li><a href="metal-buildings-nevada.html">Nevada</a></li><li><a href="metal-buildings-new-hampshire.html">New Hampshire</a></li><li><a href="metal-buildings-new-jersey.html">New Jersey</a></li><li><a href="metal-buildings-new-mexico.html">New Mexico</a></li><li><a href="metal-buildings-new-york.html">New York</a></li><li><a href="metal-buildings-north-carolina/">North Carolina</a></li><li><a href="metal-buildings-north-dakota.html">North Dakota</a></li><li><a href="metal-buildings-ohio.html">Ohio</a></li><li><a href="metal-buildings-oklahoma.html">Oklahoma</a></li><li><a href="metal-buildings-oregon.html">Oregon</a></li><li><a href="metal-buildings-pennsylvania.html">Pennsylvania</a></li><li><a href="metal-buildings-rhode-island.html">Rhode Island</a></li><li><a href="metal-buildings-south-carolina/">South Carolina</a></li><li><a href="metal-buildings-south-dakota.html">South Dakota</a></li><li><a href="metal-buildings-tennessee/">Tennessee</a></li><li><a href="metal-buildings-texas.html">Texas</a></li><li><a href="metal-buildings-utah.html">Utah</a></li><li><a href="metal-buildings-vermont.html">Vermont</a></li><li><a href="metal-buildings-virginia.html">Virginia</a></li><li><a href="metal-buildings-washington.html">Washington</a></li><li><a href="metal-buildings-west-virginia.html">West Virginia</a></li><li><a href="metal-buildings-wisconsin.html">Wisconsin</a></li><li><a href="metal-buildings-wyoming.html">Wyoming</a></li></ul>
+<p class="area-dir-heading">Cities</p>
+<ul><li><a href="metal-carports-augusta-ga/">Augusta, GA</a></li><li><a href="metal-buildings-austin-tx.html">Austin, TX</a></li><li><a href="metal-buildings-baton-rouge-la.html">Baton Rouge, LA</a></li><li><a href="metal-carports-bowling-green-ky/">Bowling Green, KY</a></li><li><a href="metal-carports-charlotte-nc/">Charlotte, NC</a></li><li><a href="metal-carports-chattanooga-tn/">Chattanooga, TN</a></li><li><a href="metal-buildings-dallas-tx.html">Dallas, TX</a></li><li><a href="metal-buildings-fayetteville-ar.html">Fayetteville, AR</a></li><li><a href="metal-buildings-fort-worth-tx.html">Fort Worth, TX</a></li><li><a href="metal-carports-gulfport-ms/">Gulfport, MS</a></li><li><a href="metal-buildings-houston-tx.html">Houston, TX</a></li><li><a href="metal-carports-huntsville-al/">Huntsville, AL</a></li><li><a href="metal-buildings-little-rock-ar.html">Little Rock, AR</a></li><li><a href="metal-carports-louisville-ky/">Louisville, KY</a></li><li><a href="metal-carports-memphis-tn/">Memphis, TN</a></li><li><a href="metal-carports-mobile-al/">Mobile, AL</a></li><li><a href="metal-carports-nashville-tn/">Nashville, TN</a></li><li><a href="metal-buildings-oklahoma-city-ok.html">Oklahoma City, OK</a></li><li><a href="metal-carports-raleigh-nc/">Raleigh, NC</a></li><li><a href="metal-buildings-san-antonio-tx.html">San Antonio, TX</a></li><li><a href="metal-carports-savannah-ga/">Savannah, GA</a></li><li><a href="metal-buildings-shreveport-la.html">Shreveport, LA</a></li><li><a href="metal-buildings-tulsa-ok.html">Tulsa, OK</a></li></ul>
+</div>
+</details>
+<script>(function(){function showArea(){var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);if(el&&el.classList.contains('area-dir')){el.open=true;}}window.addEventListener('hashchange',showArea);document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.charAt(0)==='#'){var el=document.getElementById(h.slice(1));if(el&&el.classList.contains('area-dir'))el.open=true;}});showArea();})();</script>
 </div></footer>
 </body>
 </html>
